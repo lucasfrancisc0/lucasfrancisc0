@@ -6,10 +6,12 @@
 
 Desenvolvo software para o varejo. No Grupo Koch, trabalho no **Portal de Compras**, no **Gestor de Projetos** e na **Plataforma de Colaboradores Intermitentes**.
 
-## Engenharia no dia a dia
+## Ferramentas e técnicas
 
-- **Backend e integrações:** APIs REST em Node.js e TypeScript com NestJS ou Fastify, integração com ERPs e trabalho com Oracle e PL/SQL. Prefiro isolar regras de negócio e dependências externas em módulos que possam ser testados separadamente.
-- **Frontend e entrega:** interfaces operacionais em React e Next.js, testes automatizados com Vitest ou Jest e deploy com Docker e CI/CD.
-- **Desenvolvimento com agentes:** escrevo skills próprias, documento as convenções do repositório e preparo o fluxo para que agentes implementem funcionalidades em mudanças revisáveis. Testes e revisão do diff fazem parte da validação antes do merge.
+- **APIs, arquitetura e integrações:** Node.js e TypeScript com NestJS, Fastify e Express. APIs REST, arquitetura modular, separação entre domínio e infraestrutura e idempotência em integrações.
+- **Dados e processamento assíncrono:** Oracle e PL/SQL em integrações com ERP; PostgreSQL e Prisma no acesso a dados; filas e jobs com Redis e BullMQ e atualizações em tempo real com Server-Sent Events (SSE).
+- **Frontend:** React, Next.js e shadcn/ui em portais, painéis e fluxos operacionais.
+- **Testes, deploy e observabilidade:** Vitest e Jest para testes automatizados, GitHub Actions para CI/CD, Docker e Docker Swarm para deploy. Prometheus, Grafana e Loki para métricas, painéis e logs.
+- **Agentes de IA e automação:** workflows com n8n, Langflow e Mastra. Crio skills próprias e preparo repositórios com convenções, decisões de arquitetura documentadas (ADRs) e testes automatizados para que agentes implementem funcionalidades com mudanças que possam ser revisadas antes do merge.
 
 **[Fale comigo no LinkedIn ↗](https://www.linkedin.com/in/lucasfrancisco-dev/)**
