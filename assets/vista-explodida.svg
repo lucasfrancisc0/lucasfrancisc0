@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 176" width="1100" height="176" role="img" aria-labelledby="title">
+<title id="title">Vista Explodida</title>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#111a25"/><stop offset="1" stop-color="#1b3b58"/></linearGradient>
+<linearGradient id="trace"><stop stop-color="#5484ab" stop-opacity=".25"/><stop offset=".72" stop-color="#79b4db"/><stop offset="1" stop-color="#9dd4f6"/></linearGradient>
+<linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#d8edff"/><stop offset="1" stop-color="#86bce8"/></linearGradient>
+</defs>
+<rect width="1100" height="176" fill="url(#bg)" rx="11"/>
+<path d="M670 0H1054L971 176H611Z" fill="#183149"/>
+<path d="M945 0h144a11 11 0 0 1 11 11v154a11 11 0 0 1-11 11H846Z" fill="#214260" opacity=".7"/>
+<g fill="none" stroke="#6a9abd" opacity=".26">
+<path d="M677 0v32l-44 45v99M698 0v27l-44 45v104M719 0v22l-44 45v109"/>
+<path d="M913 23h62l17 14h70M958 148h104M1035 147v-11"/>
+</g>
+<g fill="none" stroke="url(#trace)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M43 109h159l20-12h300l17-10h221" stroke-width="1.4"/>
+<path d="M43 124h116l21-10h329l21-12h144" opacity=".54"/>
+<path d="M43 94h139l20-11h285" opacity=".45"/>
+</g>
+<g fill="#8ebadb"><circle cx="43" cy="109" r="2.5"/><circle cx="539" cy="87" r="2"/><circle cx="674" cy="102" r="1.5"/></g>
+<g stroke-linejoin="round">
+<path d="M757 121l125-31 102 27v7l-125 32-102-28Z" fill="#163552"/>
+<path d="M757 121l125-31 102 27-125 32Z" fill="#2a567b" stroke="#5080a5"/>
+<path d="M754 92l125-31 102 27v7l-125 32-102-28Z" fill="#315b7b"/>
+<path d="M754 92l125-31 102 27-125 32Z" fill="#5590bb" stroke="#8cbee4"/>
+<path d="M745 61l125-31 102 27v7L847 96 745 68Z" fill="#659bc7"/>
+<path d="M745 61l125-31 102 27-125 32Z" fill="url(#top)" stroke="#c5e7ff"/>
+</g>
+</svg>
