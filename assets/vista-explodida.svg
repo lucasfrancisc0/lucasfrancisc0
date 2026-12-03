@@ -2,27 +2,58 @@
 <title id="title">Vista Explodida</title>
 <desc id="description">Terminal ilustrativo com npm test, npm run build e git diff --check. Ao final, três placas azuis se separam em vista explodida.</desc>
 <style>
-  @keyframes reveal {from {width:0px} to {width:var(--length)}}
-  @keyframes admitted {from {opacity:0} to {opacity:1}}
-  @keyframes top-open {0% {transform:translateY(27px)} 80% {transform:translateY(-1.4px)} 100% {transform:translateY(0)}}
-  @keyframes base-open {0% {transform:translateY(-26px)} 80% {transform:translateY(1.4px)} 100% {transform:translateY(0)}}
-  @keyframes signal {0% {stroke-dashoffset:14;opacity:0} 10% {opacity:1} 90% {opacity:1} 100% {stroke-dashoffset:-102;opacity:0}}
+  @keyframes type-test {
+    0%,1.25% {width:0;animation-timing-function:steps(8,end)}
+    7.25%,100% {width:100px}
+  }
+  @keyframes type-build {
+    0%,8.75% {width:0;animation-timing-function:steps(13,end)}
+    16.375%,100% {width:160px}
+  }
+  @keyframes type-diff {
+    0%,19.375% {width:0;animation-timing-function:steps(16,end)}
+    27.875%,100% {width:197px}
+  }
+  @keyframes show-test {0% {opacity:0} 1.25%,100% {opacity:1}}
+  @keyframes show-build {0% {opacity:0} 8.75%,100% {opacity:1}}
+  @keyframes show-diff {0% {opacity:0} 19.375%,100% {opacity:1}}
+  @keyframes top-open {
+    0%,37.75% {transform:translateY(27px)}
+    45.55% {transform:translateY(-1.4px)}
+    47.5%,100% {transform:translateY(0)}
+  }
+  @keyframes base-open {
+    0%,37.75% {transform:translateY(-26px)}
+    45.55% {transform:translateY(1.4px)}
+    47.5%,100% {transform:translateY(0)}
+  }
+  @keyframes signal {
+    0%,30.375% {stroke-dashoffset:14;opacity:0}
+    31.25% {stroke-dashoffset:5;opacity:1}
+    37.5% {stroke-dashoffset:-93;opacity:1}
+    38.5%,100% {stroke-dashoffset:-102;opacity:0}
+  }
   .signal {opacity:0}
+  /* All elements share one eight-second cycle; the last 4.2s are still. */
   @media (prefers-reduced-motion:no-preference) {
-    .type {animation:reveal var(--duration) steps(var(--steps),end) var(--delay) both}
-    .prompt {animation:admitted 1ms step-end var(--delay) both}
-    #top-plate {animation:top-open .78s cubic-bezier(.22,.7,.29,1) 3.02s both}
-    #base-plate {animation:base-open .78s cubic-bezier(.22,.7,.29,1) 3.02s both}
-    .signal {animation:signal .65s linear 2.43s both}
+    #cmd0 .type {animation:type-test 8s linear infinite}
+    #cmd1 .type {animation:type-build 8s linear infinite}
+    #cmd2 .type {animation:type-diff 8s linear infinite}
+    .prompt.test {animation:show-test 8s step-end infinite}
+    .prompt.build {animation:show-build 8s step-end infinite}
+    .prompt.diff {animation:show-diff 8s step-end infinite}
+    #top-plate {animation:top-open 8s cubic-bezier(.22,.7,.29,1) infinite}
+    #base-plate {animation:base-open 8s cubic-bezier(.22,.7,.29,1) infinite}
+    .signal {animation:signal 8s linear infinite}
   }
 </style>
 <defs>
 <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#111a25"/><stop offset="1" stop-color="#1b3b58"/></linearGradient>
 <linearGradient id="trace"><stop stop-color="#5484ab" stop-opacity=".25"/><stop offset=".72" stop-color="#79b4db"/><stop offset="1" stop-color="#9dd4f6"/></linearGradient>
 <linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#d8edff"/><stop offset="1" stop-color="#86bce8"/></linearGradient>
-<clipPath id="cmd0"><rect class="type" x="84" y="49" width="100" height="25" style="--length:100px;--steps:8;--duration:0.48s;--delay:0.1s"/></clipPath>
-<clipPath id="cmd1"><rect class="type" x="84" y="78" width="160" height="25" style="--length:160px;--steps:13;--duration:0.61s;--delay:0.7s"/></clipPath>
-<clipPath id="cmd2"><rect class="type" x="84" y="107" width="197" height="25" style="--length:197px;--steps:16;--duration:0.68s;--delay:1.55s"/></clipPath>
+<clipPath id="cmd0"><rect class="type" x="84" y="49" width="100" height="25"/></clipPath>
+<clipPath id="cmd1"><rect class="type" x="84" y="78" width="160" height="25"/></clipPath>
+<clipPath id="cmd2"><rect class="type" x="84" y="107" width="197" height="25"/></clipPath>
 </defs>
 <rect width="1100" height="176" fill="url(#bg)" rx="11"/>
 <path d="M670 0H1054L971 176H611Z" fill="#183149"/>
@@ -36,11 +67,11 @@
 <g fill="#6083a3"><circle cx="57" cy="31" r="2.9"/><circle cx="69" cy="31" r="2.9"/><circle cx="81" cy="31" r="2.9"/></g>
 <text x="100" y="35" fill="#a7bfd4" font-family="monospace" font-weight="600" font-size="12.5" letter-spacing="1.5">WORKSPACE / CHECKS</text>
 <g font-family="monospace" font-size="20.5">
-  <text class="prompt" x="63" y="69" fill="#7ac4fa" style="--delay:0.1s">$</text>
+  <text class="prompt test" x="63" y="69" fill="#7ac4fa">$</text>
   <text x="84" y="69" fill="#e1edfa" textLength="96" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd0)">npm test</text>
-  <text class="prompt" x="63" y="98" fill="#7ac4fa" style="--delay:0.7s">$</text>
+  <text class="prompt build" x="63" y="98" fill="#7ac4fa">$</text>
   <text x="84" y="98" fill="#e1edfa" textLength="156" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd1)">npm run build</text>
-  <text class="prompt" x="63" y="127" fill="#7ac4fa" style="--delay:1.55s">$</text>
+  <text class="prompt diff" x="63" y="127" fill="#7ac4fa">$</text>
   <text x="84" y="127" fill="#e1edfa" textLength="192" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd2)">git diff --check</text>
 </g>
 <path d="M534 88h66l17-10h69l21 9h49" stroke="#6e9ec2" stroke-width="1.4" fill="none"/>
