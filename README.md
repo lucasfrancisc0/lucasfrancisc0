@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full Stack · TypeScript, Node.js, React e NestJS**
 
-![Terminal ilustrativo com pnpm exec tsc --noEmit, pnpm exec vitest run e pnpm build, seguido da abertura das três camadas azuis da Vista Explodida](./assets/vista-explodida.svg)
+![Terminal ilustrativo com pnpm exec tsc --noEmit, pnpm exec vitest run e pnpm build, seguido da abertura das três camadas azuis da Vista Explodida](./assets/vista-explodida-pnpm.svg)
 
 Desenvolvo software para o varejo. No Grupo Koch, trabalho no **Portal de Compras**, no **Gestor de Projetos** e na **Plataforma de Colaboradores Intermitentes**.
 
