@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 176" width="1100" height="176" role="img" aria-labelledby="title description">
 <title id="title">Vista Explodida</title>
-<desc id="description">Terminal ilustrativo com npm test, npm run build e git diff --check. Ao final, três placas azuis se separam em vista explodida.</desc>
+<desc id="description">Terminal ilustrativo com pnpm exec tsc --noEmit, pnpm exec vitest run e pnpm build. Ao final, três placas azuis se separam em vista explodida.</desc>
 <style>
   @keyframes type-test {
-    0%,1.25% {width:0;animation-timing-function:steps(8,end)}
-    7.25%,100% {width:100px}
+    0%,1.25% {width:0;animation-timing-function:steps(22,end)}
+    10.25%,100% {width:268px}
   }
   @keyframes type-build {
-    0%,8.75% {width:0;animation-timing-function:steps(13,end)}
-    16.375%,100% {width:160px}
+    0%,11.875% {width:0;animation-timing-function:steps(20,end)}
+    20.75%,100% {width:244px}
   }
   @keyframes type-diff {
-    0%,19.375% {width:0;animation-timing-function:steps(16,end)}
-    27.875%,100% {width:197px}
+    0%,22.5% {width:0;animation-timing-function:steps(10,end)}
+    29.375%,100% {width:124px}
   }
   @keyframes show-test {0% {opacity:0} 1.25%,100% {opacity:1}}
-  @keyframes show-build {0% {opacity:0} 8.75%,100% {opacity:1}}
-  @keyframes show-diff {0% {opacity:0} 19.375%,100% {opacity:1}}
+  @keyframes show-build {0% {opacity:0} 11.875%,100% {opacity:1}}
+  @keyframes show-diff {0% {opacity:0} 22.5%,100% {opacity:1}}
   @keyframes top-open {
     0%,37.75% {transform:translateY(27px)}
     45.55% {transform:translateY(-1.4px)}
@@ -51,9 +51,9 @@
 <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#111a25"/><stop offset="1" stop-color="#1b3b58"/></linearGradient>
 <linearGradient id="trace"><stop stop-color="#5484ab" stop-opacity=".25"/><stop offset=".72" stop-color="#79b4db"/><stop offset="1" stop-color="#9dd4f6"/></linearGradient>
 <linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#d8edff"/><stop offset="1" stop-color="#86bce8"/></linearGradient>
-<clipPath id="cmd0"><rect class="type" x="84" y="49" width="100" height="25"/></clipPath>
-<clipPath id="cmd1"><rect class="type" x="84" y="78" width="160" height="25"/></clipPath>
-<clipPath id="cmd2"><rect class="type" x="84" y="107" width="197" height="25"/></clipPath>
+<clipPath id="cmd0"><rect class="type" x="84" y="49" width="268" height="25"/></clipPath>
+<clipPath id="cmd1"><rect class="type" x="84" y="78" width="244" height="25"/></clipPath>
+<clipPath id="cmd2"><rect class="type" x="84" y="107" width="124" height="25"/></clipPath>
 </defs>
 <rect width="1100" height="176" fill="url(#bg)" rx="11"/>
 <path d="M670 0H1054L971 176H611Z" fill="#183149"/>
@@ -68,11 +68,11 @@
 <text x="100" y="35" fill="#a7bfd4" font-family="monospace" font-weight="600" font-size="12.5" letter-spacing="1.5">WORKSPACE / CHECKS</text>
 <g font-family="monospace" font-size="20.5">
   <text class="prompt test" x="63" y="69" fill="#7ac4fa">$</text>
-  <text x="84" y="69" fill="#e1edfa" textLength="96" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd0)">npm test</text>
+  <text x="84" y="69" fill="#e1edfa" textLength="264" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd0)">pnpm exec tsc --noEmit</text>
   <text class="prompt build" x="63" y="98" fill="#7ac4fa">$</text>
-  <text x="84" y="98" fill="#e1edfa" textLength="156" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd1)">npm run build</text>
+  <text x="84" y="98" fill="#e1edfa" textLength="240" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd1)">pnpm exec vitest run</text>
   <text class="prompt diff" x="63" y="127" fill="#7ac4fa">$</text>
-  <text x="84" y="127" fill="#e1edfa" textLength="192" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd2)">git diff --check</text>
+  <text x="84" y="127" fill="#e1edfa" textLength="120" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd2)">pnpm build</text>
 </g>
 <path d="M534 88h66l17-10h69l21 9h49" stroke="#6e9ec2" stroke-width="1.4" fill="none"/>
 <path d="M534 102h84l17-9h111" stroke="#4b7798" stroke-width="1" fill="none" opacity=".52"/>
