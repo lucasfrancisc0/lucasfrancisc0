@@ -1,15 +1,15 @@
 # Lucas Francisco
 
-**Desenvolvedor Full Stack · Node.js, TypeScript, React e NestJS**
+**Desenvolvedor Full Stack · TypeScript, Node.js, React e NestJS**
 
-![Vista Explodida: três camadas azuis ligadas por linhas de desenho técnico](./assets/vista-explodida.svg)
+![Terminal ilustrativo com npm test, npm run build e git diff --check, seguido da abertura das três camadas azuis da Vista Explodida](./assets/vista-explodida.svg)
 
-Sou desenvolvedor full stack no varejo. No Grupo Koch, trabalho no **Portal de Compras**, no **Gestor de Projetos** e na **Plataforma de Colaboradores Intermitentes**.
+Desenvolvo software para o varejo. No Grupo Koch, trabalho no **Portal de Compras**, no **Gestor de Projetos** e na **Plataforma de Colaboradores Intermitentes**.
 
-## Como trabalho
+## Engenharia no dia a dia
 
-Quando uma regra de negócio muda, quero conseguir encontrar onde ela está, testar a mudança e revisar o impacto sem adivinhar. É por isso que me interesso por arquitetura modular, testes automatizados e decisões técnicas bem documentadas.
-
-Trabalho com agentes de IA tanto em aplicações quanto no fluxo de desenvolvimento. Crio skills próprias e preparo repositórios para que os agentes entendam as convenções do projeto. A validação continua passando por testes e revisão de código.
+- **Backend e integrações:** APIs REST em Node.js e TypeScript com NestJS ou Fastify, integração com ERPs e trabalho com Oracle e PL/SQL. Prefiro isolar regras de negócio e dependências externas em módulos que possam ser testados separadamente.
+- **Frontend e entrega:** interfaces operacionais em React e Next.js, testes automatizados com Vitest ou Jest e deploy com Docker e CI/CD.
+- **Desenvolvimento com agentes:** escrevo skills próprias, documento as convenções do repositório e preparo o fluxo para que agentes implementem funcionalidades em mudanças revisáveis. Testes e revisão do diff fazem parte da validação antes do merge.
 
 **[Fale comigo no LinkedIn ↗](https://www.linkedin.com/in/lucasfrancisco-dev/)**
